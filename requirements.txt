@@ -1,1 +1,2 @@
 Flask
+# Dependencies for Smart Exam Seating
